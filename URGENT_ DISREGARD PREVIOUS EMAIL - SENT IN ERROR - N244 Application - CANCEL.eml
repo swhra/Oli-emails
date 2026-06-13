@@ -1,0 +1,205 @@
+Delivered-To: samwhadams@gmail.com
+Received: by 2002:a05:6a11:a60d:b0:694:afbe:9332 with SMTP id fm13csp2488235pxc;
+        Sat, 21 Feb 2026 18:08:23 -0800 (PST)
+X-Forwarded-Encrypted: i=5; AJvYcCUzjqnatcVgGH2Jn222ceE2xv/Bwt1JYj+k2+J0WYH1vFQd+bBrZGZ5ywb9dzW+zwJ8s6fM+JKfp50O@gmail.com
+X-Received: by 2002:a05:7301:6704:b0:2ba:7f26:d863 with SMTP id 5a478bee46e88-2bd7bb53991mr2303586eec.16.1771726103352;
+        Sat, 21 Feb 2026 18:08:23 -0800 (PST)
+ARC-Seal: i=4; a=rsa-sha256; t=1771726103; cv=pass;
+        d=google.com; s=arc-20240605;
+        b=IqchNjaBYl2FMBhzf27WNrm0g2Rsjj9wixNzo14BBVmfSuXpNjv/YcatlZoCcjWgFi
+         9RI/oABpE7IXO/imRdmmpBagZs/XBEW2q2ms4ZTQtT/57UlsO3gyFhxujR3lL8emjN7y
+         QXn4yWzM6wmijedZGVbpBSL995IulnlNRw4T0v0Yz0BNKzoKpTkIaKBldg4J9IF+ikgT
+         BMgRD0Rrd3Ady4CbHoONQD3FDo/tkXbhXNgbLZdmoL7HOgg2vplKdmN/wMwKf4XSWQLQ
+         36glRMmo4suCmqT8wGIvTeZGD9fsSkir2huFRSbzHR4E8rGdQ3z7rgHmG7K/cny7NAl8
+         vbPA==
+ARC-Message-Signature: i=4; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=cc:to:subject:message-id:date:from:mime-version:dkim-signature
+         :delivered-to;
+        bh=nSDOD5v5QRaky739eFwszCPBj0CXR/oMTBkyC4RFTI8=;
+        fh=sAIirOPe+AoCECrdzNuATINt4qU0hEOEKdlyApFDi3Q=;
+        b=Zi0qzKnkTyD+tSFRgN8xPbpT5KaUbGDX/Fh6OlKQyytdehezJJ0dCB7zpXi3gokjU3
+         O9hPQ34EHQWWOlicjYmZibZ9PLH9OeNRYc8FJqxLb/jWOhHeFp+Mj1LEfS++oVaDw82Z
+         29MerTimQTu+xPJhnGV9pIDcz4xZUqbJ9W46yxUCyiUcAzXZEcbBojBzaXDvjT/3MR1g
+         goBtJoM9hiiWDA1iHli+9gQH0Mtmj3wtmB9yh6IU/2BrmnCnNrpbKUcS7b51TSMDH0ji
+         hyWdS3RBvdZBmlZd7MgK0i+/rBv2IKnSaFoEFAvFF17NSUEgYIRDQNtMbbNUFZ73G0s+
+         mdPw==;
+        dara=google.com
+ARC-Authentication-Results: i=4; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=emxesoyr;
+       arc=pass (i=3 spf=pass spfdomain=gmail.com dkim=pass dkdomain=gmail.com dmarc=pass fromdomain=gmail.com);
+       spf=pass (google.com: domain of samrobinsonadams+caf_=samwhadams=gmail.com@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom="samrobinsonadams+caf_=samwhadams=gmail.com@gmail.com";
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <samrobinsonadams+caf_=samwhadams=gmail.com@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id 5a478bee46e88-2bd7da8bd3esor416387eec.1.2026.02.21.18.08.23
+        for <samwhadams@gmail.com>
+        (Google Transport Security);
+        Sat, 21 Feb 2026 18:08:23 -0800 (PST)
+Received-SPF: pass (google.com: domain of samrobinsonadams+caf_=samwhadams=gmail.com@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=emxesoyr;
+       arc=pass (i=3 spf=pass spfdomain=gmail.com dkim=pass dkdomain=gmail.com dmarc=pass fromdomain=gmail.com);
+       spf=pass (google.com: domain of samrobinsonadams+caf_=samwhadams=gmail.com@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom="samrobinsonadams+caf_=samwhadams=gmail.com@gmail.com";
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+ARC-Seal: i=3; a=rsa-sha256; t=1771726103; cv=pass;
+        d=google.com; s=arc-20240605;
+        b=XV4qLI45G0DbfJp2A5twh1C6Xjey2zmvySquz3LcUePy8wfk3xeO4pxV/7JgH2CFBS
+         xuvtZ2bA1tphsggapXv811bdEDWy3AGBDQY4fJltEDholQ4jtFxCf2obBLfQv9VELofg
+         mYbw6uCXNH+TZ3FNKHQdIOxkHE5fb1ce6qJC/hOVBT3w1pwmIZm8wjnEgbkEsazgEPRZ
+         m+uEdRe+Zv49iZB0YQ4/npjYttie4w+v7ohDyp9kMnWLlB4jAZ1b4D0ylJRY96127kZs
+         kTMEmO7eFXI0s+WMjYc/8mfkD2wTA+dMPKeIwOgKnjGkEk28YwpDp3dxkbeyxggu8wkS
+         Q5nA==
+ARC-Message-Signature: i=3; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=cc:to:subject:message-id:date:from:mime-version:dkim-signature
+         :delivered-to;
+        bh=nSDOD5v5QRaky739eFwszCPBj0CXR/oMTBkyC4RFTI8=;
+        fh=sAIirOPe+AoCECrdzNuATINt4qU0hEOEKdlyApFDi3Q=;
+        b=fXyM8fen1vEYmNoJqw9efjkVy2GLzj0T+kRRmCQYkM67kkDikOmNaAbn8FumUdFk3x
+         c51nQgdtlEhuVD+xXAeEm94S+FHY8vwpgEpqOgUKN9hxq09KPYgxyRh54aoNsczPRpAU
+         hpelf7E/g8J7GJenbFA2oExXIzm+E4/cbXtsiH9nLBNXGDdHtUyOnsemcvG/stIdGhj6
+         URJdHcBPhnpkMl2usUMfaLZP7giz5IzqZy6kpX6KEdXgyIaMbvdWx1WUiNYiOHAJt4gl
+         +g+Fl4FkdzcEDfBF7nE2d1JTOutj7t6smqOy5R9r9e3DCJxLgZeglrC7L5cLIJ3kh5bD
+         2i2g==;
+        dara=google.com
+ARC-Authentication-Results: i=3; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=emxesoyr;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of oliver.wilson168@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=oliver.wilson168@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1771726103; x=1772330903;
+        h=cc:to:subject:message-id:date:from:mime-version:x-gm-gg
+         :dkim-signature:delivered-to:x-forwarded-for:x-forwarded-to
+         :x-gm-message-state:from:to:cc:subject:date:message-id:reply-to;
+        bh=nSDOD5v5QRaky739eFwszCPBj0CXR/oMTBkyC4RFTI8=;
+        b=ffXAx3c3Yc+arsn5JbIGav16t5Q7iEJpCuHSocRL/vJxyIz2u0qSuU9xe4dAugUepi
+         /OJcUtUsLMuk8+1SeLXFt3uhIpeYLqJZ/Tld9vHAx1lwG08Ntc0G67qoOhQIFFb4pgBx
+         krrAAGYyma1NXaAuQBoAzXIzkxEYi4K80aMGSIFWxQ1vLW4IVlTqDaZ+mmeU1aGuTmqd
+         Vw8kMtumSNMsCffRmDDZ+I1L+gXxk4mqYa4N0UK44WolTroT6bGdN985uC94zG09NS/K
+         WbI9r3wbPTuKqo0vrY2P2gkiAb05x8Iww9kHNUckIf7IDkTVZu7BtH/tnCieL4wy33TD
+         v9fw==
+X-Forwarded-Encrypted: i=3; AJvYcCWGRGbfYh74e5NEhhLhVDypZw1uwNixdSLX1BseDQ5auLCsIwkZpis+O7gml97bnMkjgh3T8jF1B7Kv@gmail.com
+X-Gm-Message-State: AOJu0YxLCmlTyfVmO9ZQ1K1pjuSDDyegVaV4dA6WmbcKuOdR4OhMp8k6
+	qHRWbPurPNpGJb+ay4rOV6tHimzdkY6s85Y9pBbjL/MutPSd5719stMrwnH/WmVc9lHXntHC0o3
+	A/RZbfsEv4gGsWUNtB4uupt7vgcOx70IFcc26g9E4mF2Q04298J0NXXVtJG3m8Vk=
+X-Received: by 2002:a05:7022:160c:b0:124:9e46:830e with SMTP id a92af1059eb24-1276acb77b8mr1117724c88.1.1771726102950;
+        Sat, 21 Feb 2026 18:08:22 -0800 (PST)
+X-Forwarded-To: samwhadams@gmail.com
+X-Forwarded-For: samrobinsonadams@gmail.com samwhadams@gmail.com
+Delivered-To: samrobinsonadams@gmail.com
+Received: by 2002:a05:7022:1b0b:b0:120:5bc5:6420 with SMTP id ti11csp2222970dlb;
+        Sat, 21 Feb 2026 18:08:21 -0800 (PST)
+X-Received: by 2002:a2e:bc06:0:b0:384:9158:6bd6 with SMTP id 38308e7fff4ca-389a5c3221amr8348921fa.1.1771726101131;
+        Sat, 21 Feb 2026 18:08:21 -0800 (PST)
+ARC-Seal: i=2; a=rsa-sha256; t=1771726101; cv=pass;
+        d=google.com; s=arc-20240605;
+        b=hDOHO973iLsmwWkpgazWGFh4phhi5UN+a8t3IrGYYh0bS0OeJXDXJRu9rxT+dPP7gY
+         eAbjHHD62LduXed9x1JYawW50GJoNGJeQEuLPSf59HN2m1T8ATcSoXIcaEQUcesE5gg2
+         0DguoRGx5YrLsmqBzLvYRWTPWa3QP7jf3U3n2cjjrqmWmNhD/mZAcugBj2w/mFhlODsd
+         kIZ8mJ1dmrPpaq+D/8Vzatm/l+H3iDf2sn3yV7CghUgWLR/+7BM17B1QaSv+kfzlVMHV
+         kDclhrCcugZm8NSqjkL80SKoDz+SjJgO+SGhbMl+8bLgxWUoz+wtKetT7gofOpo2M92t
+         kgYQ==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=cc:to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=nSDOD5v5QRaky739eFwszCPBj0CXR/oMTBkyC4RFTI8=;
+        fh=2n4g+IkKrJJFoz+ghncM9RvaXanuPEFFLayBPpEtVQo=;
+        b=kVO4Pjnm4brbSpNlOmdNjwrQ0dFpbBXhOukXqx3Ac5mu1cw3c4k50GCsE4JM3hvncK
+         BsPTjajRFyGdZXc82VZBGK2jlGWHgJSvHZU0b1pdygNxauc0pkAMo+L0R/essPca5mu2
+         hhuVwb5fbvhsLmSJC2aAIkueUvCBCL1SmeZdNmH+iONQZqjP/FdgrgoGhUIoS3/o9N+b
+         fJJtHk8E0uBNKh9F3Da1Oip7zoC0rKl5X6YM2YHsmjT/PeSRe/1+B4A++0gC37vZ51kE
+         OeiheSrV2j/0iAtg8TlNx4Zprvf6sy8az8XevbvngVNCHS9ljuJcvdOVYlHNQ+E/bpAv
+         QV/Q==;
+        dara=google.com
+ARC-Authentication-Results: i=2; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=emxesoyr;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of oliver.wilson168@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=oliver.wilson168@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <oliver.wilson168@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id 38308e7fff4ca-389a7af4cd0sor3988641fa.21.2026.02.21.18.08.20
+        for <samrobinsonadams@gmail.com>
+        (Google Transport Security);
+        Sat, 21 Feb 2026 18:08:21 -0800 (PST)
+Received-SPF: pass (google.com: domain of oliver.wilson168@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+ARC-Seal: i=1; a=rsa-sha256; t=1771726100; cv=none;
+        d=google.com; s=arc-20240605;
+        b=PIoCk1vgMQ7A6H7bWdRdH0tgKVD3frVQvZvi5QH+yT254gIRE6I1ItPkfp3zNARPsv
+         PxzyF6ZajR1nXYRf8/3SsgG16MYBAuJWPZgsek4BBcsZ0yzU0txoTATOkQzhkmIy3aPL
+         4cZXD/tZhoKuQrGnlaDRwEBVyWWh7pnvTZZ0qD9++D+bhSIj97HulmqvF1HHc5IvgpFP
+         ERF+7ARglV+DLJcVNWfGsjacdTteQABHLR5vy7qBApTrZpTIFvoXBMcX7hIPnPU+E9Xv
+         QYiPLXezjvDVxfE8GnthJ27Ew+iSwv9+bgLA2dQBKnkU8z2nVZXsVuCFPYD4dsCA1VDE
+         KTwA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=cc:to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=nSDOD5v5QRaky739eFwszCPBj0CXR/oMTBkyC4RFTI8=;
+        fh=2n4g+IkKrJJFoz+ghncM9RvaXanuPEFFLayBPpEtVQo=;
+        b=TBG5rAtNfEyjO4MElmlsyvoKDzgNGbWS8etkaW+GCXKVdICErvhfg6d4lkAC9M9wBv
+         +XYOjolB4k3oTza3Fs0EkLEH+bhazzxbunZz+/ixizP8OESS6oe0enFuaD85e3TL9ITH
+         /a7d+c4K/N5lVCDaAS4NZLN0LdVqNRpZWaOkiNyocZzEjdm7+8jISwRhQiEU/nSisvCB
+         cFNA9BI94J8NxkjwvekHIDBQh8uoj3Dx2RR2+g5sAMgbFHe9nXWjc4icPAneu5KE8j0k
+         8gpLSN2FrFyfjFIWCLY8WdObfVnjHjRB/YyhnlCG95NC0STCtxoPuwLAjI1Np7D6W6iX
+         GJHw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20230601; t=1771726100; x=1772330900; dara=google.com;
+        h=cc:to:subject:message-id:date:from:mime-version:from:to:cc:subject
+         :date:message-id:reply-to;
+        bh=nSDOD5v5QRaky739eFwszCPBj0CXR/oMTBkyC4RFTI8=;
+        b=emxesoyriAiu32Tn1v9iOlujumBUyfrEbIfTbg3T6e9QSkj4gVFD2jGpVvlIGCAr+4
+         5obpgSGmuLFLzEDiS40ZU5rbZF8RMku5g0Ha2mMqrPihrnvZF2/8g5UAG8Ml/18IIsgV
+         SU3oeo/ZJtnu/39aNZ8xDBdtd5f8p6brwJv/puTdTgJf0poNGZtuFh82/izFz76iKlEC
+         CiY19K6Nw1+J42yUhJiGhlSrHlEjjnzqgyubIU8fOhnfWGWrqQRC+n5YcfM+fGhhZNAf
+         4G0hR9lhKZpN9RRoBZDz1hp0gAWUGC9NlHCMAtVy2fCiwnE41S4z1eIc/rS36KasdQeM
+         vlwg==
+X-Gm-Gg: AZuq6aKfZ2Cstt2wlVq9h7jpUXus/NUL+P4b7hXZLmNjdVCrfTWbXdGOHV4HjOJFVR7
+	8ihpxplDpAjbS23mEBcDk/MUosYEvua6S0mkBapN1Rm2PCh8rGFYY1M+VtCy5JmcA2lIUV6PZUH
+	UNjj7QxLqKZIBxNHFRZyMxKwBqqnNUSi0/VByVvSYLJr5UwFlpyAfS0LAvpv9B/fRYp/YgZ1jfP
+	5zkA99PQYnWLsBFsao3SIjytQKUFiVraaK0GOjVGjq7WQjJFY32kAVjJKSust+geRPPyFy4Ds5Z
+	Tj4Qkzw=
+X-Received: by 2002:ac2:4bcd:0:b0:59e:62b4:a248 with SMTP id
+ 2adb3069b0e04-5a0ed8a5e64mr1196408e87.31.1771726100393; Sat, 21 Feb 2026
+ 18:08:20 -0800 (PST)
+MIME-Version: 1.0
+From: Oliver Babington Wilson <oliver.wilson168@gmail.com>
+Date: Sun, 22 Feb 2026 02:07:44 +0000
+X-Gm-Features: AaiRm535VDzepXVIHPAQ9OjMedOrW7uGvQtlVwXItSrV23E_KeUluD8kgM8A0bs
+Message-ID: <CAJ163zqo-QmxUU4rDjRi=_e5cXNdVte++xKf=H5Q660GmxmA5g@mail.gmail.com>
+Subject: URGENT: DISREGARD PREVIOUS EMAIL - SENT IN ERROR - N244 Application - CANCEL
+To: enquiries.centrallondon.countycourt@justice.gov.uk
+Cc: Samuel William Howard Robinson-Adams <samrobinsonadams@gmail.com>
+Content-Type: multipart/alternative; boundary="000000000000da73d1064b6020cb"
+
+--000000000000da73d1064b6020cb
+Content-Type: text/plain; charset="UTF-8"
+
+To Whom It May Concern,
+
+Regarding the previous N244 Applications, all of them, sent to this e-mail
+address: cancel them. Myself, Oliver Babington Wilson, and my partner,
+Samuel Robinson-Adams, have decided to cancel the application with our
+draft order, noting that it is an inappropriate remedy for our situation,
+and we will be seeking conventional relationship help.
+
+Kind regards,
+
+Oliver Babington Wilson
+
+--000000000000da73d1064b6020cb
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr">To Whom It May Concern,<div><br></div><div>Regarding the p=
+revious N244 Applications, all of them, sent to this e-mail address: cancel=
+ them. Myself, Oliver Babington Wilson, and my partner, Samuel Robinson-Ada=
+ms, have decided to cancel the application with our draft order, noting tha=
+t it is an inappropriate remedy for our situation, and we will be seeking c=
+onventional relationship help.</div><div><br></div><div>Kind regards,</div>=
+<div><br></div><div>Oliver Babington Wilson</div></div>
+
+--000000000000da73d1064b6020cb--
